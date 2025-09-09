@@ -1,0 +1,18 @@
+﻿@model MiniWebMVC.Models.LoginViewModel.UserProfileModel    
+
+<h2>User Profile</h2>
+
+<p><strong>Name:</strong> @Model.Name</p>
+<p><strong>Email:</strong> @Model.Email</p>
+<p><strong>Role:</strong> @Model.Role</p>
+
+@if (!string.IsNullOrEmpty(Model.PictureUrl))
+{
+    <div>
+        <img src="@Model.PictureUrl" alt="User Picture" width="200" />
+    </div>
+}
+else
+{
+    <p>No profile picture available.</p>
+}

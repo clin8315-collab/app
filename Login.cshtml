@@ -1,0 +1,25 @@
+﻿@model MiniWebMVC.Models.LoginViewModel.CredentialwithDomainModel
+
+
+
+<form asp-action="Login" method="post">
+    <label>Username</label>
+    <input type="text" name="Username" />
+
+    <label>Password</label>
+    <input type="password" name="Password" />
+
+    <label>Domain</label>
+    <select name="Domain">
+        <option value="DEMOHOMEBUILDER">DEMOHOMEBUILDER</option>
+        <option value="Demo">Demo</option>
+        <option value="Test">Test</option>
+    </select>
+
+    <button type="submit">Login</button>
+</form>
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:red">@ViewBag.Error</p>
+}
